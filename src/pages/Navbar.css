@@ -1,0 +1,85 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 1.5rem;
+  background: #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+  box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.logo {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #2575fc;
+  cursor: pointer;
+  white-space: nowrap;
+   ;
+}
+
+.search {
+  flex: 1;
+  max-width: 450px;
+  margin: 0 1.5rem;
+  padding: 0.45rem 1rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.search:focus {
+  border-color: #2575fc;
+  box-shadow: 0 0 5px rgba(37, 117, 252, 0.3);
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.btn {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  border: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+  text-decoration: none; 
+  display: inline-block;
+}
+
+.btn-post {
+  background: #6a11cb;
+  color: white;
+}
+.btn-post:hover {
+  background: #5710a5;
+  transform: translateY(-2px);
+}
+
+.btn-login {
+  background: #2575fc;
+  color: white;
+}
+.btn-login:hover {
+  background: #1a5edc;
+  transform: translateY(-2px);
+}
+
+.btn-logout {
+  background: #e63946;
+  color: white;
+}
+.btn-logout:hover {
+  background: #c72c38;
+  transform: translateY(-2px);
+}

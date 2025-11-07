@@ -1,0 +1,29 @@
+.dashboard-container {
+    width: 100%;
+    min-height: 100vh;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    background: url(../images/1.jpeg);
+    background-size: cover;
+    background-position: center;
+    flex-direction: column;
+    padding-top: 70px;
+    
+}
+
+.success-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.success-msg {
+    background: #e0f7e9;
+    color: #2e7d32;
+    padding: 1rem 2rem;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
